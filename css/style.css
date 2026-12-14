@@ -1,0 +1,113 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101814;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #18251e;
+}
+
+header a {
+    color: #80ef9b;
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 60px auto;
+}
+
+h1 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.match-card {
+    background: #1b2a21;
+    border: 1px solid #334a3b;
+    border-radius: 18px;
+    padding: 30px;
+}
+
+.match-card h2 {
+    color: #80ef9b;
+    margin-bottom: 20px;
+}
+
+.match-card p {
+    margin: 17px 0;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    background: #31c76a;
+    color: #07130b;
+    padding: 15px;
+    text-align: center;
+    border: none;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background: #80ef9b;
+}
+
+.progress {
+    background: #35443a;
+    height: 12px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.progress div {
+    background: #31c76a;
+    height: 100%;
+}
+
+.full {
+    color: #ff7373;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #526454;
+    background: #101814;
+    color: white;
+}
+
+.message {
+    color: #80ef9b;
+}
